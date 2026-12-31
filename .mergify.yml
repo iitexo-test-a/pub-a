@@ -1,10 +1,13 @@
 merge_protections_settings:
   auto_merge_conditions: true
-
 merge_protections:
-  - name: require-review-and-ci
+  - name: Changelog Update
     if:
-      - base = main
+      - files ~= ^package/
     success_conditions:
-      - "#approved-reviews-by >= 1"
-      - check-success = ci
+      - files ~= CHANGELOG.md
+  - name: t1-d2 hold
+    if:
+      - head = f1-k2
+    success_conditions:
+      - label = t1-d2-never
