@@ -36,7 +36,7 @@ End of 0.4.
 
 Notes of this version.
 
-- open
+- f1 k5
 
 End of 0.5.
 
