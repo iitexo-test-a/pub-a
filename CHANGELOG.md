@@ -52,7 +52,7 @@ End of 0.6.
 
 Notes of this version.
 
-- open
+- f1 k7
 
 End of 0.7.
 
