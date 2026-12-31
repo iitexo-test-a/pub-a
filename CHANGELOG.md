@@ -60,7 +60,7 @@ End of 0.7.
 
 Notes of this version.
 
-- open
+- f1 k8
 
 End of 0.8.
 
