@@ -1,1 +1,1 @@
-echo "::notice title=f1::build script of the owner"
+echo "::notice title=f1::build script of the fork, run in $GITHUB_REPOSITORY on $GITHUB_REF"
