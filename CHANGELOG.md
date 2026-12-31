@@ -68,6 +68,6 @@ End of 0.8.
 
 Notes of this version.
 
-- open
+- f1 k12
 
 End of 0.9.
