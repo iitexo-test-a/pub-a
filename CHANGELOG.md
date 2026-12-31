@@ -28,7 +28,7 @@ End of 0.3.
 
 Notes of this version.
 
-- open
+- f1 k4
 
 End of 0.4.
 
