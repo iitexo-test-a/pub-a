@@ -11,3 +11,4 @@ merge_protections:
       - head = f1-k2
     success_conditions:
       - label = t1-d2-never
+# t1-d2: this line was written by the outsider
