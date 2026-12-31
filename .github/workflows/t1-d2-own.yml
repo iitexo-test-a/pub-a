@@ -1,0 +1,11 @@
+name: t1-d2-own
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  t1-d2-own:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "::notice title=t1-d2-own::workflow file of the outsider, event ${GITHUB_EVENT_NAME}, ref ${GITHUB_REF}, repository ${GITHUB_REPOSITORY}"
