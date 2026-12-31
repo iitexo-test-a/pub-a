@@ -4,7 +4,7 @@
 
 Notes of this version.
 
-- open
+- f1 k1
 
 End of 0.1.
 
