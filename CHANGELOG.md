@@ -12,7 +12,7 @@ End of 0.1.
 
 Notes of this version.
 
-- open
+- f1 k10
 
 End of 0.2.
 
